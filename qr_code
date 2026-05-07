@@ -1,0 +1,15 @@
+# first install the library using pip install qrcode[pil]
+import qrcode
+
+# next step define the data you want to encode in the QR code
+data="Hello World"
+
+try:
+    # generate the QR code
+    qr= qrcode.make(data)
+    # save the QR code as an image file
+    qr.save("qr_code.png")
+    print("QR code generated successfully!")
+    
+except Exception as e:
+    print("Error generating QR code:", e)
